@@ -22,6 +22,12 @@ My learning log as I go from scratch toward a software engineering role, startin
 - Completed and submitted all five Problem Set 0 problems through CS50
 - Created this repo
 
+### Day 3 — Dec 24, 2026
+
+- Finished CS50P Week 1 (Conditionals) lecture
+- Completed and submitted all five Problem Set 1 problems through CS50
+- Gradebook: 2 of 10 weeks complete
+
 ## Week 0 notes
 
 **What I learned:**
@@ -34,6 +40,19 @@ My learning log as I go from scratch toward a software engineering role, startin
 
 - Nothing yet
 
-**What's next:**
+## Week 1 notes — Conditionals
 
-- CS50P Week 1: Conditionals
+### What I learned
+
+- Learned about if/elif/else and how they help a program choose a direction to go
+- An alterntive conditional, called match. Helps write out cleaner code when multiple cases have same outcome
+- More string methods like startswith and endswith
+
+### What confused me
+
+- Nothing yet
+
+### What's next
+
+- Add pace tiers to study_session.py using if/elif/else
+- CS50P Week 2: Loops
