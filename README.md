@@ -28,6 +28,11 @@ My learning log as I go from scratch toward a software engineering role, startin
 - Completed and submitted all five Problem Set 1 problems through CS50
 - Gradebook: 2 of 10 weeks complete
 
+### Day 4 — Dec 25, 2026
+
+- Added pace_message() to study_session.py using if/elif/else tiers
+- Tested boundary cases: exactly 20.00 pace says "On target"
+
 ## Week 0 notes
 
 **What I learned:**
@@ -54,5 +59,4 @@ My learning log as I go from scratch toward a software engineering role, startin
 
 ### What's next
 
-- Add pace tiers to study_session.py using if/elif/else
 - CS50P Week 2: Loops
